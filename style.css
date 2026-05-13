@@ -1,0 +1,423 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:#fff;
+}
+
+.hero{
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1549207107-2704df6b92ab?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  padding:30px 8%;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:20px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+.logo img{
+  width:150px;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:#38bdf8;
+}
+
+.hero-content{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  max-width:650px;
+}
+
+.hero-content h1{
+  font-size:58px;
+  line-height:1.1;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:18px;
+  color:#d1d5db;
+  margin-bottom:30px;
+}
+
+.btn{
+  width:fit-content;
+  padding:14px 32px;
+  background:#38bdf8;
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+  background:#0ea5e9;
+}
+
+.services{
+  padding:100px 8%;
+  background:#111827;
+}
+
+.title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.title h2{
+  font-size:40px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:#1e293b;
+  padding:35px;
+  border-radius:18px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  margin-bottom:15px;
+  font-size:24px;
+  color:#38bdf8;
+}
+
+.card p{
+  color:#cbd5e1;
+  line-height:1.7;
+}
+
+.about{
+  padding:120px 8%;
+  background:#0f172a;
+}
+
+.about-container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.mini-title{
+  color:#38bdf8;
+  letter-spacing:3px;
+  font-size:14px;
+  font-weight:600;
+}
+
+.about-text h2{
+  font-size:50px;
+  margin:20px 0;
+  line-height:1.2;
+}
+
+.about-text p{
+  color:#cbd5e1;
+  line-height:1.9;
+  margin-bottom:35px;
+}
+
+.about-buttons{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn-outline{
+  padding:14px 34px;
+  border:2px solid #38bdf8;
+  border-radius:12px;
+  color:#fff;
+  text-decoration:none;
+  transition:0.3s;
+  font-weight:600;
+}
+
+.btn-outline:hover{
+  background:#38bdf8;
+}
+
+.about-image img{
+  width:100%;
+  border-radius:25px;
+  height:500px;
+  object-fit:cover;
+}
+
+.galeria{
+  padding:100px 8%;
+  background:#111827;
+}
+
+.galeria-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.galeria-grid img{
+  width:100%;
+  height:240px;
+  object-fit:cover;
+  border-radius:18px;
+  transition:0.4s;
+}
+
+.galeria-grid img:hover{
+  transform:scale(1.03);
+}
+
+.stats{
+  padding:80px 8%;
+  background:#0f172a;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+
+.stat-box{
+  background:#1e293b;
+  padding:40px 30px;
+  border-radius:20px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.stat-box:hover{
+  transform:translateY(-8px);
+}
+
+.stat-box h3{
+  font-size:42px;
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+.stat-box p{
+  color:#cbd5e1;
+}
+
+.contact{
+  padding:120px 8%;
+  background:#111827;
+  display:flex;
+  justify-content:center;
+}
+
+.contact-box{
+  max-width:800px;
+  text-align:center;
+  background:#1e293b;
+  padding:70px 50px;
+  border-radius:30px;
+}
+
+.contact-box h2{
+  font-size:48px;
+  margin:20px 0;
+}
+
+.contact-box p{
+  color:#cbd5e1;
+  line-height:1.8;
+  margin-bottom:35px;
+}
+
+@media(max-width:900px){
+
+  .about-container{
+    grid-template-columns:1fr;
+  }
+
+  .about-text h2{
+    font-size:38px;
+  }
+
+  .contact-box h2{
+    font-size:36px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .hero-content h1{
+    font-size:42px;
+  }
+
+}
+.hero{
+  padding-top:120px;
+}
+
+
+.btn-outline:hover{
+  outline:none;
+  border:2px solid #e7ecee;
+  box-shadow:none;
+}
+
+/* ================================= */
+/* RESPONSIVIDADE UNIVERSAL */
+/* ================================= */
+
+*{
+    max-width:100%;
+    box-sizing:border-box;
+}
+
+html,
+body{
+    overflow-x:hidden;
+}
+
+/* IMAGENS */
+
+img,
+video{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+/* GRID */
+
+.grid,
+.cards,
+.products,
+.services,
+.container-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+/* FLEX */
+
+.flex,
+.navbar,
+.menu,
+.hero-content,
+.buttons{
+    flex-wrap:wrap;
+}
+
+/* TEXTOS */
+
+h1,
+h2,
+h3,
+p,
+span,
+a,
+button{
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+}
+
+/* BOTÕES */
+
+button,
+.btn,
+a{
+    max-width:100%;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    section{
+        padding-left:20px !important;
+        padding-right:20px !important;
+    }
+
+    h1{
+        font-size:2rem !important;
+        line-height:1.2 !important;
+    }
+
+    h2{
+        font-size:1.5rem !important;
+    }
+
+    p{
+        font-size:0.95rem !important;
+    }
+
+    .hero,
+    .hero-content{
+        text-align:center;
+    }
+
+    .hero{
+        padding-top:140px !important;
+        padding-bottom:80px !important;
+    }
+
+    .btn,
+    button{
+        width:100%;
+        text-align:center;
+    }
+
+    .card,
+    .product-card,
+    .service-card{
+        width:100% !important;
+    }
+
+}
